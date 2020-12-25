@@ -47,3 +47,19 @@
 ![None](https://github.com/aeprmnv/aeprmnv.github.io/blob/master/Lab2/plantum.png)
 
 ## Лабораторная работа №3
+
+## Диаграмма последовательности:
+
+*[Текст](https://github.com/aeprmnv/aeprmnv.github.io/blob/master/lab3/plantuml.txt) и [рисунок](https://github.com/aeprmnv/aeprmnv.github.io/blob/master/lab3/plantuml.png) диаграммы последовательности.*
+
+![None](https://github.com/aeprmnv/aeprmnv.github.io/blob/master/lab3/plantuml.png)
+
+Менеджер отправляет заказ повару через приложение, отображение заказа производится в виде рецепта блюда. Повар подтверждает получение заказа.
+
+## ER - диаграмма:
+
+*[Текст](https://github.com/aeprmnv/aeprmnv.github.io/blob/master/lab3/ER.txt) и [рисунок](https://github.com/aeprmnv/aeprmnv.github.io/blob/master/lab3/ER.png) диаграммы классов.*
+
+![None](https://github.com/aeprmnv/aeprmnv.github.io/blob/master/lab3/ER.png)
+
+Заказ является записью в Базе Данных, которая относится к информационным потокам; состоит из рецепта, отзыва и еды.
